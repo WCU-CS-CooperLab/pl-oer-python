@@ -15,5 +15,5 @@
         {"name": "author:prairielearn.com", "color": "blue3", "description": "questions created by prairielearn team"},
         {"name": "license:CC-BY-NC", "color": "yellow3", "description": "license for all prairielearn.com questions"}   
     ],
-    "timezone": "America/Chicago"
+    "timezone": "America/New York"
 }
